@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <?php
+// nowe
+
+echo "<br>Zadanie 4<br>";
+$wynik = 1.1;
+do {
+    echo $wynik . "<br>";
+    $wynik *= 2;
+} while ($wynik * 2 <= 50);
+
+
+// nowe 1
+$wynik = 1.1;
+do {
+    echo $wynik . "<br>";
+    $wynik *= 2;
+    if ($wynik > 50) {
+        break;
+    }
+} while (true);
+
+// nowe 2
+
+$owoce = ["jablko", "banan", "gruszka"];
+echo $owoce[0]; // wypisze: jablko
+
+?>
+</body>
+</html>
